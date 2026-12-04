@@ -5,9 +5,6 @@
 - ✈️ Doing stuff about software, infra, devops at Tarmac Technologies
 - 🎧 Have been building a neural-based audio interface
 - :rocket: Been co-founder at <a target="_blank" href="https://www.noteece.com">Noteece</a>, a User Generated Content solution
-- :school: I am a french software engineer from ISEP (Paris)
-- :technologist: I love imaging new innovative solutions
-- :nerd_face: Always `learning new things`
 
 <br>
 
